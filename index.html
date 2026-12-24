@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Check the weather</h1>
+    <form id="search">
+      <label for="city">City</label>
+      <div class="row">
+        <input id="city" placeholder="Kathmandu" required>
+        <button>Search</button>
+      </div>
+    </form>
+    <p id="status" role="status"></p>
+    <section id="result" hidden>
+      <h2 id="place"></h2>
+      <p id="temp"></p>
+      <p id="details"></p>
+    </section>
+    <footer><a href="https://open-meteo.com">Weather data by Open-Meteo.com</a></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
