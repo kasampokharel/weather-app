@@ -1,5 +1,7 @@
 # Weather App
 
+[Live demo](https://kasam-p.github.io/weather-app/)
+
 Search a city to see its current temperature, humidity and wind.
 Built with HTML, CSS and JavaScript, using the [Open-Meteo](https://open-meteo.com) API.
 
