@@ -1,5 +1,4 @@
 # Weather App
-
 [Live demo](https://kasampokharel.github.io/weather-app/)
 
 Search a city to see its current temperature, humidity and wind.
